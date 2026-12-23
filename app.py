@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 
 st.title("Zippto Night Owl - Dashboard")
-df = pd.read_csv('orders_clean.csv', parse_dates=['created_at_ist'])
+df = pd.read_csv('orders_clean.zip', parse_dates=['created_at_ist'])
 
 city = st.selectbox("City", ["All"] + sorted(df['city'].unique().tolist()))
 if city != "All":
